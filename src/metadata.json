@@ -1,0 +1,8 @@
+{
+  "name": "Gnome External Theme Manager",
+  "description": "Allow theme management between programs. ",
+  "uuid": "gnome-external-theme-manager@professormob.github.io",
+  "shell-version": [
+    "43"
+  ]
+}
